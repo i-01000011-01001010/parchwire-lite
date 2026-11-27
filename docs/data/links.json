@@ -1,7 +1,7 @@
 [
   { "heading": "Elsewhere" },
-  { "label": "Code samples", "url": "https://example.com/alex-rivera/code" },
-  { "label": "Writing", "url": "https://example.com/alex-rivera/writing" },
+  { "label": "Code samples", "url": "https://example.com/john-doe/code" },
+  { "label": "Writing", "url": "https://example.com/john-doe/writing" },
   { "heading": "Contact" },
-  { "label": "Email me", "url": "mailto:alex@example.com", "newTab": false }
+  { "label": "Email me", "url": "mailto:john@example.com", "newTab": false }
 ]

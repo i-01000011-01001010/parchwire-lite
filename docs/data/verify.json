@@ -6,15 +6,15 @@
       "title": "Professional",
       "intro": "",
       "items": [
-        { "label": "Professional profile", "value": "example.com/alex-rivera/profile", "url": "https://example.com/alex-rivera/profile", "note": "" },
-        { "label": "Email", "value": "alex@example.com", "url": "mailto:alex@example.com", "note": "Use this address for anything official." }
+        { "label": "Professional profile", "value": "example.com/john-doe/profile", "url": "https://example.com/john-doe/profile", "note": "" },
+        { "label": "Email", "value": "john@example.com", "url": "mailto:john@example.com", "note": "Use this address for anything official." }
       ]
     },
     {
       "title": "Code and writing",
       "intro": "",
       "items": [
-        { "label": "Code samples", "value": "example.com/alex-rivera/code", "url": "https://example.com/alex-rivera/code", "note": "" }
+        { "label": "Code samples", "value": "example.com/john-doe/code", "url": "https://example.com/john-doe/code", "note": "" }
       ]
     }
   ],

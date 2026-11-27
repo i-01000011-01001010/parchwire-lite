@@ -1,11 +1,11 @@
 {
   "basics": {
-    "name": "Alex Rivera",
+    "name": "John Doe",
     "label": "Support Engineer | Systems Administration | Documentation",
-    "email": "alex@example.com",
+    "email": "john@example.com",
     "phone": "555-0100",
-    "url": "https://example.com/alex-rivera",
-    "image": "",
+    "url": "https://example.com/john-doe",
+    "image": "photo.jpg",
     "summary": "SAMPLE RESUME. Every name, business, school and place in this file is made up. Replace it with your own details. Support engineer with ten years of experience keeping small teams productive. I like clear writing, calm incident handling and fixing the cause rather than the symptom.",
     "location": {
       "city": "Pinewick",
@@ -15,8 +15,8 @@
     "profiles": [
       {
         "network": "Professional network",
-        "username": "alex-rivera",
-        "url": "https://example.com/alex-rivera/profile"
+        "username": "john-doe",
+        "url": "https://example.com/john-doe/profile"
       }
     ]
   },
@@ -72,7 +72,7 @@
     {
       "name": "Answer library",
       "description": "A searchable set of short support guides used by the whole team.",
-      "url": "https://example.com/alex-rivera/answers",
+      "url": "https://example.com/john-doe/answers",
       "keywords": [
         "Documentation",
         "Search"
