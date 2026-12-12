@@ -11,7 +11,7 @@ It has:
 
 If you want an admin screen, multiple resume versions, themes, share links and a contact form, see the full Parchwire project instead. Lite is the small version.
 
-Built by [i-01000011-01001010](https://i-01000011-01001010.dev).
+Built by [i-01000011-01001010](https://i6774.com/).
 
 ## What you edit
 
